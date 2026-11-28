@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Appointment Status Updated</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; background-color:#f4f4f4;">
+
+<div style="
+        max-width:600px;
+        margin:auto;
+        background:white;
+        padding:25px;
+        border-radius:8px;
+">
+
+    <h2 style="color:#2c7be5;">
+        Hospital Queue Management System
+    </h2>
+
+    <p>
+        Dear
+        <strong th:text="${patientName}">
+            Patient
+        </strong>,
+    </p>
+
+    <p th:text="${statusMessage}">
+        Your appointment status has been updated.
+    </p>
+
+    <hr>
+
+    <table
+            style="
+                width:100%;
+                border-collapse:collapse;
+                line-height:2;
+            "
+    >
+
+        <tr>
+            <td>
+                <strong>Appointment Number</strong>
+            </td>
+
+            <td th:text="${appointmentNumber}">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Doctor</strong>
+            </td>
+
+            <td th:text="${doctorName}">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Date</strong>
+            </td>
+
+            <td th:text="${appointmentDate}">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Time</strong>
+            </td>
+
+            <td th:text="${appointmentTime}">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Previous Status</strong>
+            </td>
+
+            <td th:text="${previousStatus}">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Current Status</strong>
+            </td>
+
+            <td th:text="${newStatus}">
+            </td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <p>
+        Thank you for using the Hospital Queue Management System.
+    </p>
+
+</div>
+
+</body>
+
+</html>

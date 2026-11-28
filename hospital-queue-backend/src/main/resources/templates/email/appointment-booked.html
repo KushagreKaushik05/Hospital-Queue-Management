@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Appointment Confirmation</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; background-color:#f4f4f4;">
+
+<div style="max-width:600px;margin:auto;background:white;padding:25px;border-radius:8px;">
+
+    <h2 style="color:#2c7be5;">
+        Hospital Queue Management System
+    </h2>
+
+    <p>
+        Dear <strong th:text="${patientName}">Patient</strong>,
+    </p>
+
+    <p>
+        Your appointment has been successfully booked.
+    </p>
+
+    <hr>
+
+    <table>
+
+        <tr>
+            <td><strong>Appointment Number</strong></td>
+            <td th:text="${appointmentNumber}"></td>
+        </tr>
+
+        <tr>
+            <td><strong>Doctor</strong></td>
+            <td th:text="${doctorName}"></td>
+        </tr>
+
+        <tr>
+            <td><strong>Date</strong></td>
+            <td th:text="${appointmentDate}"></td>
+        </tr>
+
+        <tr>
+            <td><strong>Time</strong></td>
+            <td th:text="${appointmentTime}"></td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <p>
+        Please arrive 15 minutes before your appointment.
+    </p>
+
+    <p>
+        Thank you.
+    </p>
+
+</div>
+
+</body>
+</html>
